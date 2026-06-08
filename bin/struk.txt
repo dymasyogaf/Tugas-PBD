@@ -1,0 +1,4 @@
+=== STRUK PESANAN ===
+- Batagor : Rp5000.0
+---------------------
+Total Bayar (setelah diskon): Rp5000.0

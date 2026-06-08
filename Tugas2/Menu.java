@@ -1,3 +1,5 @@
+package Tugas2;
+
 public class Menu {
     private String nama;
     private double harga;

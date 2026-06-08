@@ -1,0 +1,2 @@
+Makanan,Nasi Padang,10000.0,Utama,Pedas
+Diskon,Promo Spesial,0,Promo,15.0

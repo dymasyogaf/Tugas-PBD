@@ -1,0 +1,5 @@
+=== STRUK PESANAN ===
+- Nasi Padang : Rp10000.0
+- Promo Spesial : Rp0.0
+---------------------
+Total Bayar (setelah diskon): Rp8500.0

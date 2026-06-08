@@ -1,0 +1,5 @@
+MAKANAN|Nasi Goreng|25000.00|Makanan Utama
+MAKANAN|Ayam Geprek|22000.00|Makanan Pedas
+MINUMAN|Es Teh Manis|6000.00|Minuman Dingin
+MINUMAN|Jus Jeruk|12000.00|Minuman Segar
+DISKON|Promo Mahasiswa|0.00|10.00
